@@ -22,10 +22,6 @@
 <a href = "#"><img src="https://img.shields.io/badge/-Windows-0D1117?style=for-the-badge&logo=windows&labelColor=0D1117" target="_blank"></a>
 
 <div>
-    <img src="https://komarev.com/ghpvc/?username=Makeuseun&color=blueviolet&label=Visitors" alt="Profile Views" />
-</div>
-
-<div>
   <a href = "https://wakatime.com/@69ea0e9f-52f1-48be-b000-6ecf0f210982"><img src="https://wakatime.com/badge/user/69ea0e9f-52f1-48be-b000-6ecf0f210982.svg"></a>
 </div>
 
