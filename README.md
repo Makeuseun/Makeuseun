@@ -13,7 +13,6 @@
 [![My Skills](https://skillicons.dev/icons?i=typescript,javascript,nodejs,html,css)](https://skillicons.dev)
 
 ## Tools:
-
 [![My Skills](https://skillicons.dev/icons?i=vscode,windows,github,discord)](https://skillicons.dev)
 
 <div>
