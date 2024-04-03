@@ -9,18 +9,12 @@
   <img height="150" src="https://github-readme-streak-stats.herokuapp.com?user=Makeuseun&theme=midnight-purple&hide_border=true&background=0d1117">
 </div>
 
-### Skills:
-<a href = "#"><img src="https://img.shields.io/badge/-Node.JS-0D1117?style=for-the-badge&logo=node.js&labelColor=0D1117&textColor=0D1117" target="_blank"></a>
-<a href = "#"><img src="https://img.shields.io/badge/-TypeScript-0D1117?style=for-the-badge&logo=typescript&labelColor=0D1117&textColor=0D1117" target="_blank"></a>
-<a href = "#"><img src="https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117&textColor=0D1117" target="_blank"></a>
-<a href = "#"><img src="https://img.shields.io/badge/-Python-0D1117?style=for-the-badge&logo=python&labelColor=0D1117&textColor=0D1117" target="_blank"></a>
-<a href = "#"><img src="https://img.shields.io/badge/-HTML5-0D1117?style=for-the-badge&logo=HTML5&labelColor=0D1117&textColor=0D1117" target="_blank"></a>
-<a href = "#"><img src="https://img.shields.io/badge/-CSS3-0D1117?style=for-the-badge&logo=CSS3&labelColor=0D1117&textColor=0D1117" target="_blank"></a>
+## Skills:
+[![My Skills](https://skillicons.dev/icons?i=typescript,javascript,nodejs,html,css)](https://skillicons.dev)
 
-### Tools:
-<a href = "#"><img src="https://img.shields.io/badge/-Visual%20Studio%20Code-0D1117?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC&labelColor=0D1117" target="_blank"></a>
-<a href = "#"><img src="https://img.shields.io/badge/-GitHub-0D1117?style=for-the-badge&logo=github&labelColor=0D1117" target="_blank"></a>
-<a href = "#"><img src="https://img.shields.io/badge/-Windows-0D1117?style=for-the-badge&logo=windows&labelColor=0D1117" target="_blank"></a>
+## Tools:
+
+[![My Skills](https://skillicons.dev/icons?i=vscode,windows,github,discord)](https://skillicons.dev)
 
 <div>
   <a href = "https://wakatime.com/@69ea0e9f-52f1-48be-b000-6ecf0f210982"><img src="https://wakatime.com/badge/user/69ea0e9f-52f1-48be-b000-6ecf0f210982.svg"></a>
