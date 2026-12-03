@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=160&section=header&text=Markson&fontSize=44&fontColor=ffffff&animation=fadeIn&desc=Desenvolvedor%20Full%20Stack&descAlignY=75&descSize=18" alt="Mark — Desenvolvedor Full Stack" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=DC2626,7F1D1D&height=160&section=header&text=Markson&fontSize=44&fontColor=ffffff&animation=fadeIn&desc=Desenvolvedor%20Full%20Stack&descAlignY=75&descSize=18" alt="Mark — Desenvolvedor Full Stack" />
 
 <a href="https://github.com/Makeuseun">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=2563EB&center=true&vCenter=true&width=650&lines=Desenvolvedor+Full+Stack;Construindo+solu%C3%A7%C3%B5es+web+completas;Front-end+%2B+back-end+%2B+dados" alt="Desenvolvedor Full Stack" />
